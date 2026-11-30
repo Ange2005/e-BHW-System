@@ -1,5 +1,6 @@
 const c = require('../../../controllers/scheduleController')
 module.exports = (router, staff) => {
-router.get('/', (req,res,next) => { req.query.category = 'prenatal'; c.list(req,res,next) })
-router.patch('/:id/status', staff, (req,res,next) => { req.body = {status:req.body.status}; c.update(req,res,next) })
+router.get('/:id', c.get)
+router.post('/', staff, (req,res,next) => { req.body.category = '4ps'; c.create(req,res,next) })
+router.put('/:id', staff, c.update)
 }
