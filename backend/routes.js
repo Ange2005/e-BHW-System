@@ -1,6 +1,5 @@
 const c = require('../../../controllers/scheduleController')
 module.exports = (router, staff) => {
-router.get('/:id', staff, c.get)
-router.post('/', staff, c.create)
-router.put('/:id', staff, c.update)
+router.get('/', staff, c.list)
+router.patch('/:id', staff, c.update)
 }
