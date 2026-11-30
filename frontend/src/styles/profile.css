@@ -1,0 +1,269 @@
+/* Resident profile dashboard. Imported by MyProfile.jsx. */
+
+.profile-hero {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    padding: 24px;
+    color: #fff;
+    border: 0;
+    background: radial-gradient(circle at 90% 0, rgba(252, 209, 22, .3), transparent 45%), linear-gradient(135deg, var(--brand), var(--brand-d));
+}
+
+.profile-hero .grow {
+    flex: 1;
+    min-width: 200px;
+}
+
+.profile-hero h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+.profile-hero .muted {
+    color: #cfdcff;
+    margin: 2px 0 10px;
+}
+
+.profile-hero .avatar {
+    width: 76px;
+    height: 76px;
+    font-size: 1.6rem;
+    border: 3px solid var(--flag);
+}
+
+.profile-hero .badge {
+    background: rgba(255, 255, 255, .18);
+    color: #fff;
+}
+
+.profile-hero .badge.flag {
+    background: var(--flag);
+    color: var(--flag-ink);
+}
+
+.info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px 28px;
+    margin: 0;
+}
+
+.info-item dt {
+    color: var(--mute);
+    font-size: .82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
+
+.info-item dd {
+    margin: 2px 0 0;
+    font-weight: 600;
+    font-size: 1.02rem;
+}
+
+.kids {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 12px;
+}
+
+.kid {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--child);
+    border-radius: 12px;
+}
+
+.kid .btn {
+    margin-left: auto;
+}
+
+.kid-edit {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 8px;
+    align-items: end;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    background: var(--brand-l);
+}
+
+#records-panel {
+    scroll-margin-top: 16px;
+}
+
+@media (max-width: 560px) {
+    .kid-edit {
+        grid-template-columns: 1fr;
+    }
+}
+
+.status-info .info-item {
+    background: #f2f7fc;
+    border: 1px solid #dce7f1;
+    border-radius: 10px;
+    padding: 14px;
+}
+
+.status-info .info-item dd {
+    color: #244c72;
+    font-size: 1.15rem;
+}
+
+.profile-name-flags {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.profile-name-flags h3 {
+    margin: 0 6px 0 0;
+}
+
+.profile-status {
+    display: inline-block;
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.profile-status.positive {
+    background: #e1f3e9;
+    color: #17623c;
+}
+
+.profile-status.neutral {
+    background: #eef1f5;
+    color: #475569;
+}
+
+
+/* Staff resident detail — scoped to avoid changing My Profile */
+
+.resident-detail {
+    color: #000;
+    display: grid;
+    gap: 16px;
+}
+
+.resident-detail>.btn {
+    justify-self: start;
+}
+
+.resident-detail .card {
+    margin: 0;
+}
+
+.resident-detail .muted,
+.resident-detail h3,
+.resident-detail label {
+    color: #000;
+}
+
+.resident-profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+}
+
+.resident-profile-header .avatar {
+    width: 72px;
+    height: 72px;
+    font-size: 26px;
+    flex-shrink: 0;
+}
+
+.resident-profile-header h2 {
+    font-size: 26px;
+    color: #000;
+    margin: 0 0 6px;
+}
+
+.resident-profile-header p {
+    color: #000;
+    margin: 0 0 8px;
+}
+
+.resident-tabs {
+    display: flex;
+    gap: 8px;
+    padding: 6px;
+    background: #e2ebf7;
+    border-radius: 12px;
+}
+
+.resident-tabs button {
+    flex: 1;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: #000;
+    cursor: pointer;
+}
+
+.resident-tabs button:hover {
+    background: #d0def0;
+}
+
+.resident-tabs button.active {
+    background: #203e91;
+    color: #fff;
+}
+
+.resident-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.resident-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px;
+    background: #f4f7fb;
+    border: 1px solid #dce5f0;
+    border-radius: 10px;
+}
+
+.resident-info-item span {
+    font-size: 14px;
+    color: #222;
+}
+
+.resident-info-item strong {
+    font-size: 17px;
+    font-weight: 600;
+    color: #000;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px) {
+    .resident-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .resident-info-grid {
+        grid-template-columns: 1fr;
+    }
+    .resident-tabs {
+        flex-direction: column;
+    }
+}
