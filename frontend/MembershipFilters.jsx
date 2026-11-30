@@ -1,0 +1,1 @@
+export default function MembershipFilters({f,set}) { return <div className="card filters"><input type="search" placeholder="Search name or resident ID" value={f.q} onChange={set('q')} /><select value={f.is4Ps} onChange={set('is4Ps')}><option value="">4Ps: all</option><option value="true">4Ps members</option><option value="false">Non-members</option></select></div> }
