@@ -1,0 +1,485 @@
+/* e-BHW Website, Login and Registration */
+
+.ebhw-website {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    color: #243449;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.ebhw-website * {
+    box-sizing: border-box;
+}
+
+.website-main {
+    flex: 1;
+}
+
+.ebhw-website section[id] {
+    scroll-margin-top: 100px;
+}
+
+
+/* NAVIGATION BAR */
+
+.website-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 6%;
+    background: #ffffff;
+    border-bottom: 1px solid #e1e8f0;
+    box-shadow: 0 3px 15px rgba(30, 50, 80, .05);
+}
+
+.website-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border: none;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+    color: #20334b;
+}
+
+.website-brand h2 {
+    font-size: 26px;
+    margin: 0;
+}
+
+.website-brand p {
+    font-size: 13px;
+    margin: 3px 0 0;
+    color: #64748b;
+}
+
+.website-nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.website-nav button {
+    border: none;
+    background: transparent;
+    color: #243449;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.website-nav button:hover {
+    color: #204ba5;
+}
+
+.website-btn,
+.website-nav .website-btn {
+    background: #1d4094;
+    color: #ffffff;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.website-btn:hover,
+.website-nav .website-btn:hover {
+    background: #153477;
+    color: #ffffff;
+}
+
+.website-outline {
+    padding: 13px 25px;
+    background: transparent;
+    border: 1px solid #1d4094;
+    color: #1d4094;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.website-outline:hover {
+    background: #e4edf9;
+}
+
+
+/* HOME SECTION */
+
+.website-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    min-height: 600px;
+    padding: 70px 7%;
+    background: #edf4fc;
+}
+
+.hero-label,
+.section-label {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #2856a5;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: clamp(36px, 4vw, 58px);
+    line-height: 1.15;
+    color: #20334b;
+    margin: 0 0 24px;
+    letter-spacing: -1.5px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #52657c;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(30, 50, 80, .12);
+}
+
+
+/* ABOUT SECTION */
+
+.website-about {
+    padding: 85px 7%;
+    text-align: center;
+    background: #ffffff;
+}
+
+.website-about h2,
+.website-services h2 {
+    font-size: 36px;
+    color: #20334b;
+    margin: 0 0 20px;
+}
+
+.website-about>p {
+    max-width: 850px;
+    margin: 0 auto 18px;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #64748b;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.about-card {
+    padding: 30px;
+    text-align: left;
+    border: 1px solid #dce7f4;
+    border-top: 4px solid #2856a5;
+    border-radius: 12px;
+    background: #f5f8fc;
+}
+
+.about-card h3 {
+    font-size: 21px;
+    color: #20334b;
+    margin: 0 0 12px;
+}
+
+.about-card p {
+    font-size: 15px;
+    color: #64748b;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* SERVICES SECTION */
+
+.website-services {
+    padding: 85px 7%;
+    text-align: center;
+    background: #edf4fc;
+}
+
+.section-description {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: #ffffff;
+    border: 1px solid #dce7f4;
+    border-radius: 14px;
+    padding: 30px 22px;
+    text-align: left;
+    transition: transform .2s, box-shadow .2s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(30, 50, 80, .08);
+}
+
+.service-icon {
+    display: grid;
+    place-items: center;
+    width: 60px;
+    height: 60px;
+    background: #e8f0fc;
+    border-radius: 12px;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-size: 18px;
+    color: #20334b;
+    margin: 0 0 12px;
+}
+
+.service-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* LOGIN AND REGISTRATION */
+
+.website-auth {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 75vh;
+    padding: 50px 20px;
+    background: #edf4fc;
+}
+
+.auth {
+    width: 100%;
+    max-width: 480px;
+    padding: 32px;
+    margin: auto;
+    background: #ffffff;
+    border: 1px solid #dce5f1;
+    border-radius: 16px;
+    box-shadow: 0 8px 35px rgba(30, 50, 80, .06);
+}
+
+.auth-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.auth-heading h2 {
+    font-size: 28px;
+    margin: 12px 0 8px;
+}
+
+.auth-heading p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.auth form {
+    display: grid;
+    gap: 14px;
+}
+
+.auth input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5dfec;
+    border-radius: 8px;
+}
+
+.auth form .btn {
+    width: 100%;
+}
+
+.roles {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 18px;
+    padding: 5px;
+    border-radius: 10px;
+    background: #e8effa;
+}
+
+.roles button {
+    flex: 1;
+    padding: 10px 4px;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+    cursor: pointer;
+    font-weight: 600;
+    color: #20334b;
+}
+
+.roles button.active {
+    background: #1d4094;
+    color: #ffffff;
+}
+
+.child-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 8px;
+    align-items: end;
+    padding: 10px;
+    border-radius: 10px;
+    background: #edf4fc;
+}
+
+.auth .field .roles {
+    margin-bottom: 0;
+}
+
+
+/* FOOTER */
+
+.website-footer {
+    padding: 35px 20px;
+    text-align: center;
+    background: #20334b;
+    color: #ffffff;
+}
+
+.website-footer strong {
+    font-size: 17px;
+}
+
+.website-footer p {
+    margin: 10px 0;
+    color: #d2ddeb;
+}
+
+.website-footer small {
+    color: #b6c5d9;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .website-hero {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 800px) {
+    .website-header {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+        padding: 15px;
+    }
+    .website-nav {
+        gap: 18px;
+    }
+    .ebhw-website section[id] {
+        scroll-margin-top: 150px;
+    }
+    .website-hero {
+        grid-template-columns: 1fr;
+        padding: 45px 6%;
+    }
+    .hero-image img {
+        height: 300px;
+    }
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+    .website-about,
+    .website-services {
+        padding: 50px 6%;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-grid,
+    .child-row {
+        grid-template-columns: 1fr;
+    }
+    .website-nav {
+        gap: 10px;
+    }
+    .website-nav button {
+        font-size: 13px;
+    }
+    .website-nav .website-btn {
+        padding: 10px 15px;
+    }
+    .auth {
+        padding: 22px;
+    }
+}
+
+
+/* Homepage text readability */
+
+.hero-content h1,
+.hero-content p,
+.website-about h2,
+.website-about p,
+.about-card h3,
+.about-card p,
+.website-services h2,
+.section-description,
+.service-card h3,
+.service-card p,
+.website-brand h2,
+.website-brand p {
+    color: #000000;
+}
+
+
+/* Improve text readability */
+
+.hero-content p,
+.website-about p,
+.about-card p,
+.section-description,
+.service-card p {
+    font-weight: 400;
+    line-height: 1.8;
+    opacity: 1;
+}
