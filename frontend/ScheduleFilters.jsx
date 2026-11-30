@@ -1,0 +1,2 @@
+export default function ScheduleFilters({f,set,CATEGORIES}) {return <div className="sch-filters"><input type="search" placeholder="Search name or resident ID" value={f.q} onChange={set('q')}/><input type="date" value={f.date} onChange={set('date')}/><select value={f.category} onChange={set('category')}><option value="">All types</option>{Object.entries(CATEGORIES).map(([k,v])=><option key={k} value={k}>{v}</option>)}</select></div>}
+export async function updateSchedule(api,id,changes,reload){await api(`/schedules/${id}`,{method:'PUT',body:changes});reload()}
