@@ -1,0 +1,1 @@
+export default function MedicalSearch({f,set,PARENT_TYPES}) { return <div className="card filters"><input type="search" placeholder="Search name or resident ID" value={f.q} onChange={set('q')} /><select value={f.type} onChange={set('type')}><option value="">All categories</option>{Object.entries(PARENT_TYPES).map(([k,v])=><option key={k} value={k}>{v}</option>)}</select></div> }
