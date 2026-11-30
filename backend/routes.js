@@ -1,5 +1,6 @@
-const c = require('../../../controllers/residentController')
+const c = require('../../../controllers/scheduleController')
 module.exports = (router, staff) => {
-router.get('/', staff, c.list)
-router.put('/:id/records/:recordId', staff, c.updateRecord)
+router.get('/:id', staff, c.get)
+router.post('/', staff, c.create)
+router.put('/:id', staff, c.update)
 }
