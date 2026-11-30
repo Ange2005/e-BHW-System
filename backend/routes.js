@@ -1,4 +1,5 @@
-const c = require('../../../controllers/residentController')
+const c = require('../../../controllers/vaccineController')
 module.exports = (router, staff) => {
-router.get('/', staff, c.list)
+router.post('/', staff, c.create)
+router.get('/:id', staff, c.get)
 }
