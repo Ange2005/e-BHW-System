@@ -1,5 +1,6 @@
-# 3.2.2 — Update required medical information monthly
-Monthly enforcement not verified.
+# 3.3.1 — Receive checkup schedule notifications
+
 Original project paths and archive locations:
-- `backend/routes/residentRoutes.js` → `shared/backend/routes/residentRoutes.js`
-- `backend/controllers/residentController.js` → `shared/backend/controllers/residentController.js`
+- `backend/routes/azhlie/notificationRoutes.js` → `shared/backend/routes/azhlie/notificationRoutes.js`
+- `backend/controllers/azhlie/notificationController.js` → `shared/backend/controllers/azhlie/notificationController.js`
+- `backend/services/notificationService.js` → `shared/backend/services/notificationService.js`

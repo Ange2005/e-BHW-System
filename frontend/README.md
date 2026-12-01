@@ -1,5 +1,5 @@
-# 3.2.2 — Update required medical information monthly
-Monthly enforcement not verified.
+# 3.3.1 — Receive checkup schedule notifications
+
 Original project paths and archive locations:
-- `frontend/src/pages/azhlie/ResidentRecords.jsx` → `shared/frontend/src/pages/azhlie/ResidentRecords.jsx`
-- `frontend/src/components/Records.jsx` → `shared/frontend/src/components/Records.jsx`
+- `frontend/src/pages/azhlie/Notifications.jsx` → `shared/frontend/src/pages/azhlie/Notifications.jsx`
+- `frontend/src/styles/azhlie/Notifications.css` → `shared/frontend/src/styles/azhlie/Notifications.css`
