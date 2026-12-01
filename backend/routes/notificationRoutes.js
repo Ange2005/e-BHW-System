@@ -7,4 +7,4 @@ router.use(protect)
 router.get('/', c.mine)
 router.patch('/:id/read', c.markRead)
 
-module.exports = router
+module.exports = router;
