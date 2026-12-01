@@ -1,4 +1,4 @@
-# 3.3.1 — Receive checkup schedule notifications
+# 3.3.2 — Receive vaccination schedule notifications
 
 Original project paths and archive locations:
 - `frontend/src/pages/azhlie/Notifications.jsx` → `shared/frontend/src/pages/azhlie/Notifications.jsx`
