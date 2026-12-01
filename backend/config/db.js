@@ -40,8 +40,39 @@ async function connectDB() {
         }
     }
     // WBS 3.3.4 — Azhlie D. Ramos: migrate existing databases
-    if (!(await qi.describeTable('notifications')).reminderKey) await qi.addColumn('notifications', 'reminderKey', { type: DataTypes.STRING(120), unique: true, allowNull: true })
+    if (!(await qi.describeTable('notifications')).reminderKey) {
+        await qi.addColumn('notifications', 'reminderKey', {
+            type: DataTypes.STRING(120),
+            unique: true,
+            allowNull: true
+        })
+    }
+
+    // WBS 1.5.1 / 1.6.1 — Stock correction migration
+    const correctionColumns = await qi.describeTable('stock_corrections')
+
+    if (!correctionColumns.before) {
+        await qi.addColumn('stock_corrections', 'before', {
+            type: DataTypes.INTEGER,
+            allowNull: true
+        })
+    }
+
+    if (!correctionColumns.after) {
+        await qi.addColumn('stock_corrections', 'after', {
+            type: DataTypes.INTEGER,
+            allowNull: true
+        })
+    }
+
+    if (!correctionColumns.reason) {
+        await qi.addColumn('stock_corrections', 'reason', {
+            type: DataTypes.STRING,
+            allowNull: true
+        })
+    }
+
+    console.log('Database migration: stock_corrections checked')
     console.log(`MySQL connected (${dbName})`)
 }
-
 module.exports = { sequelize, connectDB }
