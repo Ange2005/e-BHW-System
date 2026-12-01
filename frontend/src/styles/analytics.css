@@ -1,0 +1,101 @@
+/* Professional Health Analytics Dashboard */
+
+.analytics-page {
+    color: #172536;
+    padding-bottom: 25px;
+}
+
+.analytics-header {
+    margin-bottom: 25px;
+}
+
+.analytics-header h2 {
+    font-size: 30px;
+    margin: 0 0 6px;
+}
+
+.analytics-header p {
+    color: #64748b;
+    margin: 0 0 8px;
+}
+
+.analytics-header small {
+    color: #64748b;
+}
+
+.analytics-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.analytics-stat {
+    background: #fff;
+    border: 1px solid #dce5ef;
+    border-radius: 12px;
+    padding: 20px;
+    min-height: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.analytics-stat span {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.analytics-stat strong {
+    font-size: 34px;
+    color: #172536;
+}
+
+.analytics-stat.warning {
+    background: #fffbeb;
+    border-color: #ead6a0;
+}
+
+.analytics-section {
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.analytics-chart {
+    background: #fff;
+    border: 1px solid #dce5ef;
+    border-radius: 12px;
+    padding: 22px;
+    min-width: 0;
+    min-height: 320px;
+}
+
+.analytics-chart h3 {
+    font-size: 17px;
+    margin: 0 0 20px;
+}
+
+.analytics-chart.wide {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 1000px) {
+    .analytics-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .analytics-grid {
+        grid-template-columns: 1fr;
+    }
+    .analytics-stat {
+        padding: 14px;
+    }
+}
