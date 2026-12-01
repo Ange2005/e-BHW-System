@@ -1,0 +1,171 @@
+/* Reports page — Clean and professional layout */
+
+
+/* Report selector */
+
+.card.filters:has(> select:only-child) {
+    padding: 20px 24px;
+    margin-bottom: 28px;
+}
+
+.card.filters>select:only-child {
+    width: 100%;
+    max-width: 340px;
+    min-height: 46px;
+    text-transform: capitalize;
+}
+
+
+/* Report heading */
+
+.card.filters+h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0 0 22px;
+    letter-spacing: -0.5px;
+    color: #20354d;
+}
+
+
+/* Report filters */
+
+.card.filters:has(input[type="date"]) {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: end;
+    gap: 20px;
+    padding: 24px;
+    margin-bottom: 26px;
+}
+
+.card.filters:has(input[type="date"]) select,
+.card.filters input[type="date"] {
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: #fff;
+    font-size: 14px;
+}
+
+.card.filters .field {
+    margin: 0;
+}
+
+.card.filters .field span {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* Report card */
+
+.card:has(table) {
+    padding: 24px;
+    border-radius: 12px;
+}
+
+.card:has(table)>.row.between {
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 24px !important;
+}
+
+.card:has(table)>.row.between b {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+/* Report buttons */
+
+.card:has(table) .row {
+    gap: 12px;
+}
+
+.card:has(table) .btn {
+    padding: 10px 18px;
+    min-height: 40px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* Report table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+th {
+    position: sticky;
+    top: 0;
+    background: var(--brand-l);
+    color: var(--brand-d);
+    text-align: left;
+    padding: 16px 18px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+td {
+    padding: 18px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+tbody tr:nth-child(even) {
+    background: #f8faff;
+}
+
+tbody tr:hover {
+    background: #eef3ff;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* Horizontal scrolling */
+
+.scroll {
+    overflow-x: auto;
+    border-radius: 10px;
+}
+
+.scroll::-webkit-scrollbar {
+    height: 7px;
+}
+
+.scroll::-webkit-scrollbar-thumb {
+    background: #b9c8da;
+    border-radius: 10px;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 1100px) {
+    .card.filters:has(input[type="date"]) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .card.filters:has(input[type="date"]) {
+        grid-template-columns: 1fr;
+    }
+    .card:has(table) {
+        padding: 16px;
+    }
+}
