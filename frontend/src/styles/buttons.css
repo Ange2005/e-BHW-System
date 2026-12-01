@@ -1,0 +1,10 @@
+/* Buttons. */
+.btn { padding: 10px 16px; border: 0; border-radius: 10px; background: var(--brand); color: #fff; font-weight: 700; cursor: pointer; box-shadow: 0 2px 0 var(--brand-d); transition: transform .08s; }
+.btn:hover { background: var(--brand-d); }
+.btn:active { transform: translateY(1px); box-shadow: none; }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn.ghost { background: #fff; color: var(--brand); border: 1.5px solid var(--line); box-shadow: none; }
+.btn.ghost:hover { background: var(--brand-l); }
+.btn.danger { background: #fff; color: var(--bad); border: 1.5px solid #f3c4cb; box-shadow: none; }
+.btn.danger:hover { background: #fde8eb; }
+.btn.sm { padding: 5px 11px; font-size: .85rem; }

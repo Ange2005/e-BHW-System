@@ -1,0 +1,13 @@
+/* Inputs, labels, sticky search/filter bar, errors. */
+.field { display: flex; flex-direction: column; gap: 4px; font-size: .88rem; }
+.field span { color: var(--mute); font-weight: 600; }
+input, select, textarea { width: 100%; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; }
+input:hover, select:hover { border-color: #b9c6e4; }
+input:focus, select:focus { border-color: var(--brand); outline: 3px solid var(--brand-l); }
+input[type=checkbox] { width: auto; }
+.check { flex-direction: row; align-items: center; gap: 8px; align-self: end; padding-bottom: 8px; }
+input[type=search] { padding-left: 38px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235b6b86' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 11px center / 18px; }
+.filters { position: sticky; top: 10px; z-index: 5; display: flex; gap: 8px; flex-wrap: wrap; padding: 12px; border-color: #c8d3ee; }
+.filters > * { flex: 1; min-width: 150px; }
+.err { margin: 8px 0; padding: 8px 12px; border-radius: 8px; background: #fde8eb; color: var(--bad); }
+.ok { color: var(--ok); }

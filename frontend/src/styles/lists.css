@@ -1,0 +1,28 @@
+/* Lists (colour-coded rows), badges, avatars, empty states, notifications. */
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding: 12px 12px 12px 14px; border-top: 1px solid var(--line); border-left: 5px solid transparent; transition: background .12s; }
+.list li:first-child { border-top: 0; }
+.list li:hover { background: #f6f8fe; }
+.list li > div:first-child { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; }
+.list li > div:first-child .muted { flex-basis: 100%; }
+.muted { color: var(--mute); font-size: .9rem; }
+.done { opacity: .55; text-decoration: line-through; }
+/* the row's left edge shows the resident type or status at a glance */
+li[data-type=child], li[data-status=Scheduled], li[data-status=Approved] { border-left-color: var(--info); }
+li[data-type=pregnant] { border-left-color: var(--pregnant); }
+li[data-type=adult], li[data-status=Completed] { border-left-color: var(--ok); }
+li[data-status=Pending] { border-left-color: var(--warn); }
+li[data-status=Cancelled] { border-left-color: #9aa5ba; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 99px; background: var(--brand-l); color: var(--brand-d); font-size: .76rem; font-weight: 700; }
+.badge.flag { background: var(--flag); color: var(--flag-ink); box-shadow: 0 0 0 2px #fff, 0 0 0 3px var(--flag); }
+.badge.late { background: #fde8eb; color: var(--bad); }
+.badge.t-child, .badge.c-vaccination, .badge.s-Scheduled, .badge.s-Approved { background: #e3eefd; color: #0f4fa8; }
+.badge.t-pregnant, .badge.c-prenatal { background: #fde6ef; color: #a3194d; }
+.badge.t-adult, .badge.c-checkup, .badge.s-Completed { background: #dff3e8; color: #17683a; }
+.badge.c-4ps, .badge.s-Pending { background: #fdf0d0; color: #7a4f0a; }
+.badge.s-Cancelled { background: #e8ebf1; color: #4b566b; }
+.avatar { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--brand); color: #fff; font: 800 .85rem var(--font-head); }
+.avatar.child { background: var(--child); } .avatar.pregnant { background: var(--pregnant); } .avatar.adult { background: var(--adult); }
+.me .avatar { background: var(--flag); color: var(--flag-ink); }
+.empty { padding: 28px; text-align: center; color: var(--mute); }
+.unread { border-left-color: var(--flag) !important; background: #fffbe6; font-weight: 600; }

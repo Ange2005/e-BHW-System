@@ -1,0 +1,21 @@
+/* Vaccination schedule. Imported by VaccineSchedule.jsx. */
+.child-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.child-head .grow { flex: 1; min-width: 180px; }
+.child-head h3 { margin: 0; }
+.child-head p { margin: 2px 0 0; }
+.milestones { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.ms { display: flex; flex-direction: column; gap: 4px; padding: 12px; border: 1px solid var(--line); border-top: 6px solid var(--info); border-radius: 12px; background: #fff; }
+.ms p { margin: 0 0 4px; }
+.ms.done { border-top-color: var(--ok); background: #f4fbf7; }
+.ms.overdue { border-top-color: var(--bad); background: #fff6f7; }
+.ms.soon { border-top-color: var(--flag); background: #fffbe6; }
+.ms.upcoming { border-top-color: var(--info); }
+.ms-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.ms .btn { margin-top: 6px; }
+.dose { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 0; border-top: 1px dashed var(--line); font-size: .92rem; }
+.dose .given { color: var(--ok); font-weight: 600; }
+.dose small { color: var(--mute); font-weight: 400; }
+.badge.v-done { background: #dff3e8; color: #17683a; }
+.badge.v-overdue { background: #fde8eb; color: var(--bad); }
+.badge.v-soon { background: var(--flag); color: var(--flag-ink); }
+.badge.v-upcoming { background: #e3eefd; color: #0f4fa8; }

@@ -1,0 +1,10 @@
+/* Global styles. Component-specific styles are imported by their own .jsx file. */
+
+@import './variables.css';
+@import './base.css';
+@import './layout.css';
+@import './forms.css';
+@import './buttons.css';
+@import './lists.css';
+@import './print.css';
+@import "./clean.css";
