@@ -1,0 +1,40 @@
+/* Page shell: sidebar, main area, cards, grid, mobile layout. */
+.app { display: grid; grid-template-columns: 250px 1fr; min-height: 100vh; }
+.side { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; gap: 4px; padding: 22px 14px 16px; color: #dfe8ff;
+  background: radial-gradient(circle at 0 0, rgba(252,209,22,.16), transparent 45%), linear-gradient(180deg, var(--brand) 0%, var(--brand-d) 100%); }
+.brand { display: flex; align-items: center; gap: 10px; padding: 0 6px 14px; }
+.brand h1 { font: 800 1.35rem var(--font-head); margin: 0; color: #fff; }
+.brand small, .me small { display: block; opacity: .75; font-size: .78rem; text-transform: capitalize; }
+.me { display: flex; align-items: center; gap: 10px; padding: 10px; margin-bottom: 10px; border-radius: 12px; background: rgba(255,255,255,.1); }
+.me b { color: #fff; font-size: .92rem; }
+.side button { display: flex; align-items: center; gap: 12px; padding: 11px 12px; border: 0; border-left: 4px solid transparent; border-radius: 10px; background: none; color: inherit; text-align: left; cursor: pointer; }
+.side button:hover { background: rgba(255,255,255,.1); }
+.side button[aria-current=page] { background: #fff; color: var(--brand-d); font-weight: 700; border-left-color: var(--flag); }
+.side .logout { margin-top: auto; opacity: .85; }
+main { padding: 32px 32px 48px; max-width: 1040px; width: 100%; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px; margin-bottom: 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.row.between { justify-content: space-between; margin-bottom: 14px; }
+@media (max-width: 760px) {
+  .app { grid-template-columns: 1fr; }
+  .side { position: static; height: auto; flex-direction: row; overflow-x: auto; padding: 14px 10px 8px; }
+  .brand, .me { display: none; }
+  .side button { flex-direction: column; gap: 2px; font-size: .72rem; border-left: 0; border-bottom: 3px solid transparent; padding: 8px 10px; white-space: nowrap; }
+  .side button[aria-current=page] { border-bottom-color: var(--flag); }
+  .side .logout { margin-top: 0; }
+  main { padding: 18px 14px 40px; }
+}
+
+/* Keep navigation reachable independently of the content. */
+.side { height: 100dvh; overflow: hidden; }
+.side .brand, .side .me, .side .logout { flex-shrink: 0; }
+.side-menu { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 4px; scrollbar-width: thin; scrollbar-color: #8095c7 transparent; }
+.side-menu button { flex-shrink: 0; width: 100%; }
+.side button svg { flex-shrink: 0; }
+.side .logout { margin-top: 8px; border-top: 1px solid #ffffff30; }
+main { min-width: 0; max-width: none; }
+@media(max-width:760px){ .side { height:auto; overflow:visible; } .side-menu { flex-direction:row; overflow-x:auto; } .side-menu button { width:auto; } }
+
+.nurse-metrics .card { border-top: 3px solid var(--brand); min-height: 100px; }
+.nurse-metrics h2 { margin-top: 8px; }

@@ -1,0 +1,2 @@
+/* Printing: hide the sidebar, filters and the top stripe. */
+@media print { .side, .no-print, body::before { display: none !important; } .app { display: block; } main { padding: 0; max-width: none; } .card { box-shadow: none; } th { background: #eee !important; } }

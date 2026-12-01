@@ -1,0 +1,9 @@
+/* Reset, headings, focus. */
+* { box-sizing: border-box; }
+body { margin: 0; }
+body::before { content: ''; position: fixed; inset: 0 0 auto; height: 5px; z-index: 50; background: linear-gradient(90deg, var(--brand) 0 40%, var(--bad) 40% 70%, var(--flag) 70%); }
+button, input, select, textarea { font: inherit; color: inherit; }
+h2 { font-family: var(--font-head); font-weight: 800; font-size: 1.75rem; letter-spacing: -.02em; margin: 0 0 4px; }
+h3 { font-family: var(--font-head); font-weight: 700; font-size: 1.1rem; margin: 0 0 10px; }
+.sub { margin: 0 0 20px; color: var(--mute); }
+:focus-visible { outline: 3px solid var(--flag); outline-offset: 2px; }
